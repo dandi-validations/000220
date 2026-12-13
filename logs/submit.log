@@ -1,0 +1,178 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-13T04:01:13+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-13T04:01:13+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 000220 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000220 --output ./derivatives bash './code/run.sh' '.' '000220' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000220/draft/dandiset.yaml?versionId=wSXJuIow2o8gfNp_nzboRuRwzk27gNIz'"...
+2026-12-13T04:01:13+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 000220 from its S3 manifest ===
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190114001/sub-20190114001_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190201001/sub-20190201001_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190117002/sub-20190117002_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190212001/sub-20190212001_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190212003/sub-20190212003_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190212002/sub-20190212002_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190117001/sub-20190117001_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190207002/sub-20190207002_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190205001/sub-20190205001_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190214004/sub-20190214004_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190214001/sub-20190214001_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190212004/sub-20190212004_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190212005/sub-20190212005_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190214002/sub-20190214002_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190216001/sub-20190216001_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190315001/sub-20190315001_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190221001/sub-20190221001_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190314002/sub-20190314002_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190216002/sub-20190216002_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190212006/sub-20190212006_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190207001/sub-20190207001_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190314003/sub-20190314003_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190315002/sub-20190315002_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190214003/sub-20190214003_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190324002/sub-20190324002_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190314001/sub-20190314001_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190324001/sub-20190324001_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190328001/sub-20190328001_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190315003/sub-20190315003_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190402003/sub-20190402003_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190402005/sub-20190402005_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190402001/sub-20190402001_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190402004/sub-20190402004_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000220/sub-20190402002/sub-20190402002_icephys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 34)
+Registered 34 of 34 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 000220 (--missing-file-content=stream, -J 8) ===
+2026-12-13 04:01:21,085 [    INFO] Validating 34 files
+2026-12-13 04:01:36,656 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:01:38,842 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:01:40,436 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:01:40,841 [    INFO] [1/34] sub-20190201001/sub-20190201001_icephys.nwb: 2 issues
+2026-12-13 04:01:42,675 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:01:42,738 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:01:43,568 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:01:43,841 [    INFO] [2/34] sub-20190114001/sub-20190114001_icephys.nwb: 2 issues
+2026-12-13 04:01:45,655 [    INFO] [3/34] sub-20190214004/sub-20190214004_icephys.nwb: 2 issues
+2026-12-13 04:01:50,054 [    INFO] [4/34] sub-20190117001/sub-20190117001_icephys.nwb: 2 issues
+2026-12-13 04:01:50,808 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:01:52,271 [    INFO] [5/34] sub-20190212004/sub-20190212004_icephys.nwb: 2 issues
+2026-12-13 04:01:52,324 [    INFO] [6/34] sub-20190314002/sub-20190314002_icephys.nwb: 2 issues
+2026-12-13 04:01:57,281 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:02:07,036 [    INFO] [7/34] sub-20190402004/sub-20190402004_icephys.nwb: 2 issues
+2026-12-13 04:02:09,790 [    INFO] [8/34] sub-20190314001/sub-20190314001_icephys.nwb: 2 issues
+2026-12-13 04:02:12,276 [    INFO] [9/34] sub-20190216002/sub-20190216002_icephys.nwb: 2 issues
+2026-12-13 04:02:18,076 [    INFO] [10/34] sub-20190315003/sub-20190315003_icephys.nwb: 2 issues
+2026-12-13 04:02:22,421 [    INFO] [11/34] sub-20190214001/sub-20190214001_icephys.nwb: 2 issues
+2026-12-13 04:02:28,077 [    INFO] [12/34] sub-20190212005/sub-20190212005_icephys.nwb: 2 issues
+2026-12-13 04:02:29,076 [    INFO] [13/34] sub-20190212006/sub-20190212006_icephys.nwb: 2 issues
+2026-12-13 04:02:30,392 [    INFO] [14/34] sub-20190212001/sub-20190212001_icephys.nwb: 2 issues
+2026-12-13 04:02:32,051 [    INFO] [15/34] sub-20190212003/sub-20190212003_icephys.nwb: 2 issues
+2026-12-13 04:02:32,872 [    INFO] [16/34] sub-20190324001/sub-20190324001_icephys.nwb: 3 issues
+2026-12-13 04:02:39,048 [    INFO] [17/34] sub-20190117002/sub-20190117002_icephys.nwb: 2 issues
+2026-12-13 04:02:40,174 [    INFO] [18/34] sub-20190402001/sub-20190402001_icephys.nwb: 2 issues
+2026-12-13 04:02:48,221 [    INFO] [19/34] sub-20190402002/sub-20190402002_icephys.nwb: 2 issues
+2026-12-13 04:02:51,267 [    INFO] [20/34] sub-20190207002/sub-20190207002_icephys.nwb: 2 issues
+2026-12-13 04:02:55,304 [    INFO] [21/34] sub-20190314003/sub-20190314003_icephys.nwb: 2 issues
+2026-12-13 04:02:55,940 [    INFO] [22/34] sub-20190324002/sub-20190324002_icephys.nwb: 3 issues
+2026-12-13 04:02:58,268 [    INFO] [23/34] sub-20190214002/sub-20190214002_icephys.nwb: 2 issues
+2026-12-13 04:02:59,041 [    INFO] [24/34] sub-20190221001/sub-20190221001_icephys.nwb: 2 issues
+2026-12-13 04:03:01,160 [    INFO] [25/34] sub-20190214003/sub-20190214003_icephys.nwb: 2 issues
+2026-12-13 04:03:01,161 [    INFO] [26/34] sub-20190205001/sub-20190205001_icephys.nwb: 2 issues
+2026-12-13 04:03:03,452 [    INFO] [27/34] sub-20190212002/sub-20190212002_icephys.nwb: 2 issues
+2026-12-13 04:03:10,471 [    INFO] [28/34] sub-20190315001/sub-20190315001_icephys.nwb: 2 issues
+2026-12-13 04:03:12,012 [    INFO] [29/34] sub-20190328001/sub-20190328001_icephys.nwb: 3 issues
+2026-12-13 04:03:12,019 [    INFO] [30/34] sub-20190216001/sub-20190216001_icephys.nwb: 2 issues
+2026-12-13 04:03:14,424 [    INFO] [31/34] sub-20190207001/sub-20190207001_icephys.nwb: 2 issues
+2026-12-13 04:03:20,572 [    INFO] [32/34] sub-20190315002/sub-20190315002_icephys.nwb: 2 issues
+2026-12-13 04:03:22,801 [    INFO] [33/34] sub-20190402005/sub-20190402005_icephys.nwb: 2 issues
+2026-12-13 04:03:26,939 [    INFO] [34/34] sub-20190402003/sub-20190402003_icephys.nwb: 2 issues
+2026-12-13 04:03:28,379 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 105
+By severity:
+  ERROR: 3
+  WARNING: 68
+  INFO: 34
+By validator:
+  nwbinspector: 71
+  dandi: 34
+By standard:
+  N/A: 71
+  DANDI-LAYOUT: 34
+2026-12-13 04:03:28,380 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.01.18Z-4123.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-13 04:03:29,268 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.03.29Z-13400.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/000220/000220/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/000220/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-13T04:03:32+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 000220 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000220 --output ./derivatives bash './code/run.sh' '.' '000220' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000220/draft/dandiset.yaml?versionId=wSXJuIow2o8gfNp_nzboRuRwzk27gNIz'
+Log files location: ./logs/duct_
+Wall Clock Time: 139.291 sec
+Memory Peak Usage (RSS): 2.8 GB
+Memory Average Usage (RSS): 2.3 GB
+Virtual Memory Peak Usage (VSZ): 3.3 TB
+Virtual Memory Average Usage (VSZ): 113.8 GB
+Memory Peak Percentage: 16.30%
+Memory Average Percentage: 13.15%
+CPU Peak Usage: 506.90%
+Average CPU Usage: 246.64%
+
